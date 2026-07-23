@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>💪 BMI Calculator</h1>
+    <p>คำนวณดัชนีมวลกายของคุณ</p>
+
+    <div class="inputBox">
+        <input id="weight" type="number" placeholder="น้ำหนัก (กิโลกรัม)">
+    </div>
+
+    <div class="inputBox">
+        <input id="height" type="number" placeholder="ส่วนสูง (เซนติเมตร)">
+    </div>
+
+    <button onclick="calculateBMI()">
+        คำนวณ BMI
+    </button>
+
+    <div class="result">
+
+        <h2 id="bmi">--</h2>
+
+        <div id="status" class="badge">
+            กรุณากรอกข้อมูล
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
